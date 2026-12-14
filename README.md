@@ -5,6 +5,12 @@
 Red social inspirada en los chismógrafos de los años 2000, para estudiantes de la Universidad de Xalapa.
 Proyecto final de **Bases de Datos Avanzadas**. Parte 2: entorno de desarrollo y conexión entre **Node.js** y **MongoDB**.
 
+## Integrantes
+
+- José Martín Alvarez Monrea
+- Samuel Habid Bruno Canales
+- Miguel Ángel Jimenez Gomez
+
 ## Requisitos
 
 - Node.js 18 o superior
