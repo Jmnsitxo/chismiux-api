@@ -1,0 +1,24 @@
+{
+  "name": "chismiux-api",
+  "version": "1.0.0",
+  "description": "ChismiUX: red social estilo chismógrafo para estudiantes de la Universidad de Xalapa. Backend Node.js + MongoDB.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/scripts/seed.js",
+    "consultas": "node src/scripts/consultas.js",
+    "instalar": "npm install"
+  },
+  "keywords": ["mongodb", "nodejs", "express", "red-social"],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
